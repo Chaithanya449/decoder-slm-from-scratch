@@ -1,2 +1,2 @@
-# decoder-llm-from-scratch
+# decoder-slm-from-scratch
 Implementing and training a Decoder-Only Transformer language model from scratch using PyTorch.
